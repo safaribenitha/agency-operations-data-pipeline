@@ -1,0 +1,10 @@
+check_name,status,failed_rows,details
+CRM deal_id uniqueness,PASS,0,Each HubSpot deal_id should identify one CRM deal.
+PSA project_id uniqueness,PASS,0,Each Scoro project_id should identify one PSA project.
+PSA contract_id completeness,PASS,0,Projects should contain a contract_id for CRM reconciliation.
+PSA non-negative hours,PASS,0,Hours logged and budgeted should not be negative.
+CRM deal_value completeness,WARN,1,Missing deal values are allowed but filled with 0 for BI reporting.
+Fact record_key completeness,PASS,0,Every fact row must have a durable upsert key.
+Fact record_key uniqueness,PASS,0,The fact table upsert key should be unique.
+Project status null handling,PASS,0,Null statuses should be replaced with Unknown.
+Numeric metric completeness,PASS,0,BI metric fields should not contain null values.

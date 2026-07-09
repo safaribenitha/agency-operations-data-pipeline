@@ -1,0 +1,5 @@
+project_id,contract_id,hours_logged,hours_budgeted,project_status
+P-9001,D-1001,430.0,400.0,Active
+P-9002,D-1002,610.0,700.0,On Hold
+P-9003,D-9999,125.0,100.0,
+P-9004,D-1003,,250.0,Planning

@@ -1,0 +1,6 @@
+project_id,contract_id,hours_logged,hours_budgeted,project_status,deal_id,client_name,closed_won_date,deal_value,owner,is_orphaned_scoro_project,is_hubspot_deal_without_project,record_key,utilization_rate,revenue_leakage
+P-9001,D-1001,430.0,400.0,Active,D-1001,Northstar Health,2026-01-15,75000.0,Avery Chen,False,False,P-9001,107.5,4500.0
+P-9002,D-1002,610.0,700.0,On Hold,D-1002,FinEdge Capital,2026-02-03,120000.0,Morgan Lee,False,False,P-9002,87.14,0.0
+P-9004,D-1003,0.0,250.0,Planning,D-1003,BrightRoute Logistics,2026-03-22,0.0,Sam Rivera,False,False,P-9004,0.0,0.0
+,,0.0,0.0,Unknown,D-1004,CivicWorks Studio,2026-04-11,43000.0,Jordan Patel,False,True,D-1004,0.0,0.0
+P-9003,D-9999,125.0,100.0,Unknown,,,,0.0,,True,False,P-9003,125.0,3750.0
